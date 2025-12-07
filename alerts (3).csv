@@ -1,0 +1,13 @@
+when,type,action,category,description,path,hive,valueName,process.pid,process.name,process.user,process.machine
+2025-12-07T06:16:59.5182957+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\payroll.xlsx,C:\Decoys\payroll.xlsx,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.5188115+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\payroll.xlsx,C:\Decoys\payroll.xlsx,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.5231443+00:00,file,Renamed,decoy_tampering,Decoy file tampered (Renamed): C:\Decoys\payroll.xlsx,C:\Decoys\payroll.xlsx,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.3394618+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\passwords.txt,C:\Decoys\passwords.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.3577075+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\passwords.txt,C:\Decoys\passwords.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.3717248+00:00,file,Renamed,decoy_tampering,Decoy file tampered (Renamed): C:\Decoys\passwords.txt,C:\Decoys\passwords.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.3046619+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\confidential.pdf,C:\Decoys\confidential.pdf,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.3075928+00:00,file,Renamed,decoy_tampering,Decoy file tampered (Renamed): C:\Decoys\confidential.pdf,C:\Decoys\confidential.pdf,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:16:59.2619463+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\confidential.pdf,C:\Decoys\confidential.pdf,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:12:57.8222423+00:00,file,Created,generic,file Created event on C:\Decoys\secret.txt,C:\Decoys\secret.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:12:58.5708288+00:00,file,Changed,decoy_tampering,Decoy file tampered (Changed): C:\Decoys\secret.txt,C:\Decoys\secret.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC
+2025-12-07T06:13:06.786823+00:00,file,Deleted,decoy_tampering,Decoy file tampered (Deleted): C:\Decoys\secret.txt,C:\Decoys\secret.txt,,,7604,dotnet,Ninad (DEF),NINAD_PC

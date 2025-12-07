@@ -1,0 +1,17 @@
+{
+  "files": [
+    "C:\\Decoys\\secret.txt",
+    "C:\\Decoys\\payroll.xlsx",
+    "C:\\Decoys\\confidential.pdf",
+    "C:\\Decoys\\passwords.txt",
+    "C:\\Decoys\\hr-records.docx"
+  ],
+  "registry": [
+    {
+      "hive": "HKCU",
+      "path": "Software\\PEDD\\Secrets",
+      "valueName": "AdminPassword",
+      "watchSubtree": true
+    }
+  ]
+}
